@@ -54,5 +54,14 @@ window.TRIPS = [
     summary: "花卷進仙台出，福島會津五色沼、山形山寺鳴子峽、藏王秋保、猊鼻溪平泉、松島夜楓，三人自駕。",
     cover: "trips/tohoku-2025/images/image6.webp",
     href: "trips/tohoku-2025/"
+  },
+  {
+    id: "nagoya-2024",
+    name: "2024 名古屋",
+    title: "日本名古屋 8 天自由行",
+    dates: "2024.11.02 — 11.09",
+    summary: "名古屋城大須熱田神宮、名花之里、伊勢神宮、吉卜力公園、香嵐溪賞楓、高山白川鄉合掌村，三人自由行。",
+    cover: "trips/nagoya-2024/images/route-poster.webp",
+    href: "trips/nagoya-2024/"
   }
 ];
