@@ -4,132 +4,44 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>行程計畫書｜威尼斯＋多洛米蒂</title>
-<style>
-:root{--paper:#f7f1e5;--ink:#263238;--muted:#6b7168;--line:#ddd2bd;--green:#718c68;--blue:#6f93a8;--rose:#c48b7a;--brown:#8a6d4b;--card:#fffdf7}
-*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Sans TC","PingFang TC",system-ui,sans-serif;line-height:1.65}
-a{color:#38647d}.wrap{max-width:1120px;margin:0 auto;padding:0 18px 56px}
-.hero{margin:18px auto 0;max-width:1120px;padding:0 18px}
-.hero-card{position:relative;overflow:hidden;border-radius:24px;min-height:430px;display:flex;align-items:flex-end;color:#fff;box-shadow:0 18px 45px rgba(60,50,30,.22)}
-.hero-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.hero-card:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,35,45,.05),rgba(20,35,45,.72));z-index:1}
-.hero-text{position:relative;z-index:2;padding:34px}
-.kicker{letter-spacing:.22em;font-size:12px;font-weight:700}
-h1{font-family:"Noto Serif TC",serif;font-size:clamp(38px,7vw,72px);line-height:1.08;margin:8px 0}
-.subtitle{font-size:clamp(16px,2.5vw,22px)}
-.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}.meta span{background:rgba(255,255,255,.9);color:var(--ink);border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
-.tabs{position:sticky;top:0;z-index:20;background:rgba(247,241,229,.96);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);margin-top:18px}
-.tabs-inner{max-width:1120px;margin:auto;padding:10px 18px;display:flex;gap:7px;flex-wrap:wrap}
-.tab{border:1.5px solid var(--brown);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer}
-.tab.active{background:var(--green);color:#fff;border-color:var(--green)}
-.panel{display:none;padding-top:26px}.panel.active{display:block}
-.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-.span7{grid-column:span 7}.span5{grid-column:span 5}.span12{grid-column:span 12}.span4{grid-column:span 4}
-h2{font-family:"Noto Serif TC",serif;font-size:30px;margin:0 0 12px}h3{margin:0 0 8px}
-.route{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font-weight:700}
-.route span{background:#eef2e8;border:1px solid #cbd8c2;padding:7px 12px;border-radius:999px}.route i{color:var(--brown);font-style:normal}
-table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-size:13px}
-.day-picker{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px;margin-bottom:18px}
-.day-btn{border:1px solid var(--line);background:var(--card);border-radius:12px;padding:9px;text-align:left;font:inherit;cursor:pointer}
-.day-btn b{display:block}.day-btn small{color:var(--muted)}.day-btn.active{background:var(--blue);color:#fff;border-color:var(--blue)}.day-btn.active small{color:#eef6fa}
-.day-head{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:flex-start}
-.badge{background:#f3e4dc;color:#7c4a3a;border-radius:999px;padding:4px 11px;font-size:13px;font-weight:700}
-.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:16px 0}
-.photos img{width:100%;height:250px;object-fit:cover;border-radius:14px;background:#ddd}
-.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;margin:14px 0}
-.fact{background:#f4efe2;border-radius:12px;padding:12px}.fact b{display:block;color:var(--brown);font-size:13px}
-.timeline{margin:18px 0 0;padding:0;list-style:none}
-.timeline li{display:grid;grid-template-columns:150px 1fr;gap:14px;padding:11px 0;border-top:1px solid var(--line)}
-.timeline time{font-weight:800;color:var(--green)}
-.links{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.links a{border:1.5px solid var(--blue);border-radius:999px;padding:6px 13px;text-decoration:none;font-weight:700;background:#fff}
-.backup{background:#fdf3e7;border-left:5px solid var(--rose);padding:12px 14px;border-radius:10px;margin-top:16px}
-.total{font-size:34px;font-weight:900;color:var(--green)}
-.note{color:var(--muted);font-size:14px}.footer{margin-top:34px;color:var(--muted);font-size:13px;border-top:1px solid var(--line);padding-top:16px}
-@media(max-width:760px){.hero{padding:0 10px}.hero-card{min-height:380px;border-radius:18px}.hero-text{padding:22px}.wrap{padding:0 12px 44px}.span7,.span5,.span4{grid-column:span 12}.tabs-inner{padding:8px 10px}.tab{padding:7px 11px;font-size:14px}.timeline li{grid-template-columns:104px 1fr}.photos img{height:220px}table{font-size:14px}}
-</style>
+<title>旅遊計畫入口</title>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-<header class="hero"><div class="hero-card">
-<img id="cover" alt="多洛米蒂封面照片">
-<div class="hero-text">
-<div class="kicker" id="dates"></div>
-<h1 id="title"></h1>
-<div class="subtitle" id="subtitle"></div>
-<div class="meta"><span id="daysLabel"></span><span id="updated"></span><span>按下方按鈕切換分頁</span></div>
-</div></div></header>
+<header class="portal-head">
+  <div class="kicker" style="color:var(--brown)">TRIP PLANS</div>
+  <h1>旅遊計畫入口</h1>
+  <p class="portal-sub">每一趟計畫中的旅行一張卡，點進去就是那趟的完整計畫書：逐日行程、照片、費用與備案。按下方按鈕可依狀態切換。</p>
+</header>
 
-<nav class="tabs"><div class="tabs-inner" id="tabs"></div></nav>
+<nav class="tabs"><div class="tabs-inner" id="filters"></div></nav>
 
 <main class="wrap">
-<section class="panel" id="panel-overview">
-<div class="grid">
-<div class="card span7"><h2>這趟怎麼走</h2><p id="purpose"></p><div class="route" id="route"></div></div>
-<div class="card span5"><h2>參考航班</h2><div id="flights"></div></div>
-<div class="card span12"><h2>住宿基地</h2><div style="overflow-x:auto"><table><thead><tr><th>日期</th><th>基地</th><th>晚數</th><th>住宿</th></tr></thead><tbody id="bases"></tbody></table></div></div>
-</div>
-</section>
-
-<section class="panel" id="panel-days">
-<div class="day-picker" id="dayPicker"></div>
-<article class="card" id="dayCard"></article>
-</section>
-
-<section class="panel" id="panel-costs">
-<div class="grid">
-<div class="card span7"><h2>費用總覽</h2><div style="overflow-x:auto"><table><thead><tr><th>項目</th><th>說明</th><th>金額</th><th>狀態</th></tr></thead><tbody id="costRows"></tbody></table></div></div>
-<div class="card span5"><h2>已知小計</h2><div class="total" id="costTotal"></div><p id="costPer"></p><div id="costNotes"></div></div>
-</div>
-</section>
-
-<section class="panel" id="panel-stay">
-<div class="card"><h2>住宿與交通</h2><p>全程自駕，五個基地、15 晚。訂房連結與取消期限只放在自己版，不放在同行人分享頁。</p><div style="overflow-x:auto"><table><thead><tr><th>日期</th><th>基地</th><th>晚數</th><th>住宿</th></tr></thead><tbody id="bases2"></tbody></table></div><p class="note">租車：Skoda Octavia 約可放 3 個 29 吋＋1 個 24 吋行李箱；Enterprise 預估約 NT$80,000，實際以訂車報價為準。</p></div>
-</section>
-
-<section class="panel" id="panel-backups"><div class="grid" id="backupCards"></div></section>
-
-<footer class="footer">行程計畫書模板試作版 · 資料來源：Word 行程檔 · 照片為規劃參考並附原始網誌連結 · 最後更新 <span id="updated2"></span></footer>
+  <div class="trip-grid" id="tripGrid"></div>
+  <footer class="footer">旅遊計畫入口 · 每趟行程有自己的網址，可直接傳給同行人 · 內容由阿比依 Word 行程檔維護更新</footer>
 </main>
 
-<script src="trips/italy-dolomites-2027/data.js"></script>
+<script src="trips.js"></script>
 <script>
-const T=window.TRIP, $=id=>document.getElementById(id);
-const money=n=>'NT$'+n.toLocaleString('zh-TW');
-$('cover').src=T.cover;$('dates').textContent=T.dates;$('title').textContent=T.title;$('subtitle').textContent=T.subtitle;
-$('daysLabel').textContent=T.daysLabel;$('updated').textContent=T.updated;$('updated2').textContent=T.updated;$('purpose').textContent=T.purpose;
-$('route').innerHTML=T.route.map((x,i)=>(i?'<i>→</i>':'')+'<span>'+x+'</span>').join('');
-$('flights').innerHTML=T.flights.map(f=>'<p><b>'+f[0]+'</b><br>'+f[1]+'<br><span class="note">'+f[2]+'</span></p>').join('');
-const baseRows=T.bases.map(b=>'<tr>'+b.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
-$('bases').innerHTML=baseRows;$('bases2').innerHTML=baseRows;
-const tabs=[['overview','總覽'],['days','每日行程'],['costs','費用'],['stay','住宿與交通'],['backups','備案／待確認']];
-$('tabs').innerHTML=tabs.map((t,i)=>'<button class="tab'+(i?'':' active')+'" data-tab="'+t[0]+'">'+t[1]+'</button>').join('');
-document.querySelectorAll('.tab').forEach(b=>b.onclick=()=>{
- document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));
- document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id==='panel-'+b.dataset.tab));
- window.scrollTo({top:document.querySelector('.tabs').offsetTop,behavior:'smooth'});
-});
-$('panel-overview').classList.add('active');
-function renderDay(i){
- const d=T.days[i];
- document.querySelectorAll('.day-btn').forEach((b,j)=>b.classList.toggle('active',j===i));
- $('dayCard').innerHTML=
- '<div class="day-head"><div><div class="note">Day '+d.n+' · '+d.date+' · 住 '+d.base+'</div><h2>'+d.title+'</h2></div><span class="badge">體力：'+d.effort+'</span></div>'+
- '<p>'+d.summary+'</p>'+
- (d.photos.length?'<div class="photos">'+d.photos.map(p=>'<img loading="lazy" src="trips/italy-dolomites-2027/images/'+p+'.webp" alt="'+d.title+' 參考照片">').join('')+'</div><div class="note">照片來源見下方參考網誌連結。</div>':'')+
- '<div class="facts"><div class="fact"><b>餐食</b>'+d.meals+'</div><div class="fact"><b>住宿</b>'+d.stay+'</div></div>'+
- '<h3>當天時間安排</h3><ul class="timeline">'+d.timeline.map(t=>'<li><time>'+t[0]+'</time><span>'+t[1]+'</span></li>').join('')+'</ul>'+
- (d.backup?'<div class="backup"><b>彈性備案：</b>'+d.backup+'</div>':'')+
- (d.links.length?'<div class="links">'+d.links.map(l=>'<a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>').join('')+'</div>':'');
+const filters = ["全部", "規劃中", "已完成"];
+const grid = document.getElementById("tripGrid");
+function render(filter) {
+  document.querySelectorAll("#filters .tab").forEach(b =>
+    b.classList.toggle("active", b.textContent === filter));
+  const list = window.TRIPS.filter(t => filter === "全部" || t.status === filter);
+  grid.innerHTML = list.length ? list.map(t =>
+    '<a class="trip-card" href="' + t.href + '">' +
+      '<img src="' + t.cover + '" alt="' + t.name + ' 封面">' +
+      '<div class="in"><span class="status">' + t.status + ' · ' + t.dates + '</span>' +
+      '<h2>' + t.name + '</h2><div>' + t.title + '</div>' +
+      '<p class="note">' + t.summary + '</p>' +
+      '<span class="go">打開這趟計畫 →</span></div></a>'
+  ).join("") : '<div class="empty">這個狀態還沒有行程。下一趟計畫開始時，跟阿比說一聲就會加進來。</div>';
 }
-$('dayPicker').innerHTML=T.days.map((d,i)=>'<button class="day-btn" data-i="'+i+'"><b>Day '+d.n+' '+d.date+'</b><small>'+d.base+'</small></button>').join('');
-document.querySelectorAll('.day-btn').forEach(b=>b.onclick=()=>renderDay(+b.dataset.i));
-renderDay(0);
-$('costRows').innerHTML=T.costs.map(c=>'<tr><td><b>'+c[0]+'</b></td><td>'+c[1]+'</td><td>'+money(c[2])+'</td><td>'+c[3]+'</td></tr>').join('');
-const total=T.costs.reduce((s,c)=>s+c[2],0);
-$('costTotal').textContent=money(total);
-$('costPer').innerHTML='四人已知項目小計，每人約 <b>'+money(Math.round(total/4))+'</b>。';
-$('costNotes').innerHTML=T.costNotes.map(n=>'<p class="note">'+n+'</p>').join('');
-$('backupCards').innerHTML=T.backups.map(b=>'<div class="card span4"><h3>'+b[0]+'</h3><p>'+b[1]+'</p></div>').join('');
+document.getElementById("filters").innerHTML =
+  filters.map(f => '<button class="tab">' + f + '</button>').join("");
+document.querySelectorAll("#filters .tab").forEach(b => b.onclick = () => render(b.textContent));
+render("全部");
 </script>
 </body>
 </html>
