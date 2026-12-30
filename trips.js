@@ -91,4 +91,14 @@ window.TRIPS = [
     cover: "trips/tokyo-2023/images/route-poster.webp",
     href: "trips/tokyo-2023/"
   }
+  ,
+  {
+    id: "alishan-kenting-2023",
+    name: "2023 阿里山墾丁",
+    title: "阿里山 · 墾丁 · 台南八天",
+    dates: "2023.04.23 — 04.30",
+    summary: "平鎮出發，阿里山二延平與森林遊樂區、東港大鵬灣海上教堂、墾丁貓鼻頭關山夕陽與福華耍廢、台南奇美博物館、雲林土庫，國內自駕。",
+    cover: "trips/alishan-kenting-2023/images/route-poster.webp",
+    href: "trips/alishan-kenting-2023/"
+  }
 ];
