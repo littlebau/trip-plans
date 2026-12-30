@@ -3,6 +3,39 @@ const money=n=>'NT$'+n.toLocaleString('zh-TW');
 $('cover').src=T.cover;$('dates').textContent=T.dates;$('title').textContent=T.title;$('subtitle').textContent=T.subtitle;
 $('daysLabel').textContent=T.daysLabel;$('updated').textContent=T.updated;$('updated2').textContent=T.updated;$('purpose').textContent=T.purpose;
 $('route').innerHTML=T.route.map((x,i)=>(i?'<i>→</i>':'')+'<span>'+x+'</span>').join('');
+
+// 路線地圖示意圖（模板功能：資料檔提供 map.points 座標即可）
+if (T.map && T.map.points && T.map.points.length) {
+  const pts = T.map.points;
+  const path = pts.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join(' ');
+  const pins = pts.map((p,i)=>{
+    const tx = p.anchor==='end' ? p.x-16 : p.anchor==='start' ? p.x+16 : p.x;
+    const ty = p.y + (p.dy || 34);
+    return '<circle cx="'+p.x+'" cy="'+p.y+'" r="15" fill="#718c68" stroke="#fffdf7" stroke-width="3"/>'
+      + '<text x="'+p.x+'" y="'+(p.y+5)+'" text-anchor="middle" font-size="14" font-weight="800" fill="#fff">'+(i+1)+'</text>'
+      + '<text x="'+tx+'" y="'+ty+'" text-anchor="'+p.anchor+'" font-size="21" font-weight="800" fill="#263238">'+p.label+'</text>'
+      + '<text x="'+tx+'" y="'+(ty+20)+'" text-anchor="'+p.anchor+'" font-size="15" fill="#6b7168">'+p.sub+'</text>';
+  }).join('');
+  const legs = (T.map.legs||[]).map((t,i)=>{
+    if(!t || !pts[i+1]) return '';
+    const mx=(pts[i].x+pts[i+1].x)/2, my=(pts[i].y+pts[i+1].y)/2;
+    return '<text x="'+mx+'" y="'+(my+(i===0?-34:-8))+'" text-anchor="middle" font-size="13" fill="#8a6d4b" style="paint-order:stroke" stroke="#f8f3e4" stroke-width="4">'+t+'</text>';
+  }).join('');
+  const mapHtml = '<div class="route-map"><svg viewBox="0 0 800 440" role="img" aria-label="路線地圖示意圖">'
+    + '<path d="M60 90 Q240 30 430 70 T760 60 L760 440 L60 440 Z" fill="#e7efdd"/>'
+    + '<path d="M690 260 Q790 300 770 440 L560 440 Q620 350 690 260Z" fill="#cfe0e8"/>'
+    + '<ellipse cx="105" cy="285" rx="34" ry="78" fill="#b9d2de" transform="rotate(12 105 285)"/>'
+    + '<text x="105" y="392" text-anchor="middle" font-size="14" fill="#38647d">加達湖</text>'
+    + '<text x="712" y="425" text-anchor="middle" font-size="14" fill="#38647d">亞得里亞海</text>'
+    + '<g fill="#a9bfa0" opacity=".85"><path d="M300 150 L345 82 L390 150Z"/><path d="M385 165 L435 88 L485 165Z"/><path d="M540 150 L590 78 L640 150Z"/><path d="M455 205 L495 140 L535 205Z"/></g>'
+    + '<g fill="#fffdf7"><path d="M332 104 L345 82 L358 104 L348 98 L340 108Z"/><path d="M422 110 L435 88 L448 110 L438 104 L430 114Z"/><path d="M577 100 L590 78 L603 100 L593 94 L585 104Z"/></g>'
+    + '<text x="468" y="66" text-anchor="middle" font-size="16" letter-spacing="4" fill="#718c68" font-weight="800">多 洛 米 蒂</text>'
+    + '<path d="'+path+'" fill="none" stroke="#c48b7a" stroke-width="4" stroke-dasharray="10 8" stroke-linecap="round"/>'
+    + legs + pins + '</svg>'
+    + '<div class="cap">'+(T.map.caption||'')+'</div></div>';
+  $('route').insertAdjacentHTML('afterend', mapHtml);
+}
+
 $('flights').innerHTML=T.flights.map(f=>'<p><b>'+f[0]+'</b><br>'+f[1]+'<br><span class="note">'+f[2]+'</span></p>').join('');
 const baseRows=T.bases.map(b=>'<tr>'+b.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
 $('bases').innerHTML=baseRows;$('bases2').innerHTML=baseRows;
