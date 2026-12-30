@@ -26,10 +26,9 @@ if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L)
   $('route').insertAdjacentHTML('afterend',
     '<div class="route-map"><div id="osmMap" class="osm-map"></div><div class="cap">'+(T.map.caption||'')+'</div></div>');
   const map = L.map('osmMap', {scrollWheelZoom:false});
-  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
-    subdomains:'abcd',
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
   }).addTo(map);
   const latlngs = pts.map(p=>[p.lat,p.lng]);
   L.polyline(latlngs, {color:'#c48b7a', weight:4, dashArray:'10 8'}).addTo(map);
