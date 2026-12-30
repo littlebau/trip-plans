@@ -33,7 +33,7 @@ if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L)
   const latlngs = pts.map(p=>[p.lat,p.lng]);
   L.polyline(latlngs, {color:'#c48b7a', weight:4, dashArray:'10 8'}).addTo(map);
   pts.forEach((p,i)=>{
-    L.marker([p.lat,p.lng], {icon: L.divIcon({className:'', html:'<div class="num-pin">'+(i+1)+'</div>', iconSize:[30,30], iconAnchor:[15,15]})})
+    L.marker([p.lat,p.lng], {icon: L.divIcon({className:'', html:'<div class="num-pin">'+(i+1)+'</div>', iconSize:[30,30], iconAnchor:[15+(p.dx||0),15+(p.dy2||0)]})})
       .addTo(map)
       .bindPopup('<b>'+(i+1)+'. '+p.label+'</b><br>'+p.sub)
       .bindTooltip(p.label, {permanent:true, direction:p.tip||'top', offset:p.tip==='bottom'?[0,16]:p.tip==='right'?[16,0]:[0,-16]});
