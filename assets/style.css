@@ -64,3 +64,5 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px
 .leaflet-popup-content{font-family:inherit;font-size:14px}
 
 .leaflet-container img{width:auto;height:auto;max-width:none;border-radius:0}
+
+.leaflet-tile{filter:saturate(.82) sepia(.14) brightness(1.02)}
