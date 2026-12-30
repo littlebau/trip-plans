@@ -1,4 +1,18 @@
 const T=window.TRIP, $=id=>document.getElementById(id);
+
+function linkify(text){
+  if(!T.links || !text) return text;
+  const names=Object.keys(T.links).sort((a,b)=>b.length-a.length);
+  let out='', rest=String(text);
+  while(rest){
+    let best=null, bestIdx=-1;
+    for(const n of names){ const i=rest.indexOf(n); if(i>=0 && (bestIdx<0||i<bestIdx||(i===bestIdx&&n.length>best.length))){best=n;bestIdx=i;} }
+    if(!best){ out+=rest; break; }
+    out+=rest.slice(0,bestIdx)+'<a href="'+T.links[best]+'" target="_blank" rel="noopener">'+best+'</a>';
+    rest=rest.slice(bestIdx+best.length);
+  }
+  return out;
+}
 const money=n=>'NT$'+n.toLocaleString('zh-TW');
 $('cover').src=T.cover;$('dates').textContent=T.dates;$('title').textContent=T.title;$('subtitle').textContent=T.subtitle;
 $('daysLabel').textContent=T.daysLabel;$('updated').textContent=T.updated;$('updated2').textContent=T.updated;$('purpose').textContent=T.purpose;
@@ -60,7 +74,7 @@ if (T.map && T.map.points && T.map.points.length) {
 }
 
 $('flights').innerHTML=T.flights.map(f=>'<p><b>'+f[0]+'</b><br>'+f[1]+'<br><span class="note">'+f[2]+'</span></p>').join('');
-const baseRows=T.bases.map(b=>'<tr>'+b.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('');
+const baseRows=T.bases.map(b=>'<tr>'+b.map(x=>'<td>'+linkify(x)+'</td>').join('')+'</tr>').join('');
 $('bases').innerHTML=baseRows;$('bases2').innerHTML=baseRows;
 const tabs=[['overview','總覽'],['days','每日行程'],['costs','費用'],['stay','住宿與交通'],['backups','備案／待確認']];
 $('tabs').innerHTML=tabs.map((t,i)=>'<button class="tab'+(i?'':' active')+'" data-tab="'+t[0]+'">'+t[1]+'</button>').join('');
@@ -75,11 +89,11 @@ function renderDay(i){
  document.querySelectorAll('.day-btn').forEach((b,j)=>b.classList.toggle('active',j===i));
  $('dayCard').innerHTML=
  '<div class="day-head"><div><div class="note">Day '+d.n+' · '+d.date+' · 住 '+d.base+'</div><h2>'+d.title+'</h2></div><span class="badge">體力：'+d.effort+'</span></div>'+
- '<p>'+d.summary+'</p>'+
+ '<p>'+linkify(d.summary)+'</p>'+
  (d.photos.length?'<div class="photos">'+d.photos.map(p=>'<img loading="lazy" src="images/'+p+'.webp" alt="'+d.title+' 參考照片">').join('')+'</div><div class="note">照片來源見下方參考網誌連結。</div>':'')+
- '<div class="facts"><div class="fact"><b>餐食</b>'+d.meals+'</div><div class="fact"><b>住宿</b>'+d.stay+'</div></div>'+
- '<h3>當天時間安排</h3><ul class="timeline">'+d.timeline.map(t=>'<li><time>'+t[0]+'</time><span>'+t[1]+'</span></li>').join('')+'</ul>'+
- (d.backup?'<div class="backup"><b>彈性備案：</b>'+d.backup+'</div>':'')+
+ '<div class="facts"><div class="fact"><b>餐食</b>'+linkify(d.meals)+'</div><div class="fact"><b>住宿</b>'+linkify(d.stay)+'</div></div>'+
+ '<h3>當天時間安排</h3><ul class="timeline">'+d.timeline.map(t=>'<li><time>'+t[0]+'</time><span>'+linkify(t[1])+'</span></li>').join('')+'</ul>'+
+ (d.backup?'<div class="backup"><b>彈性備案：</b>'+linkify(d.backup)+'</div>':'')+
  (d.links.length?'<div class="links">'+d.links.map(l=>'<a href="'+l[1]+'" target="_blank" rel="noopener">'+l[0]+'</a>').join('')+'</div>':'');
 }
 $('dayPicker').innerHTML=T.days.map((d,i)=>'<button class="day-btn" data-i="'+i+'"><b>Day '+d.n+' '+d.date+'</b><small>'+d.base+'</small></button>').join('');
