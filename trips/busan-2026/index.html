@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2026 釜山｜旅遊計畫</title>
+<link rel="stylesheet" href="../../assets/leaflet.css?v=1">
+<link rel="stylesheet" href="../../assets/style.css?v=1">
+</head>
+<body>
+<a class="back" href="../../">← 回旅遊計畫入口</a>
+
+<header class="hero"><div class="hero-card">
+<img id="cover" alt="釜山天空膠囊列車封面照片">
+<div class="hero-text">
+<div class="kicker" id="dates"></div>
+<h1 id="title"></h1>
+<div class="subtitle" id="subtitle"></div>
+<div class="meta"><span id="daysLabel"></span><span id="updated"></span><span>按下方按鈕切換分頁</span></div>
+</div></div></header>
+
+<nav class="tabs"><div class="tabs-inner" id="tabs"></div></nav>
+
+<main class="wrap">
+<section class="panel" id="panel-overview">
+<div class="grid">
+<div class="card span7"><h2>這趟怎麼走</h2><p id="purpose"></p><div class="route" id="route"></div></div>
+<div class="card span5"><h2>參考航班</h2><div id="flights"></div></div>
+<div class="card span12"><h2>住宿基地</h2><div style="overflow-x:auto"><table><thead><tr><th>日期</th><th>基地</th><th>晚數</th><th>住宿</th></tr></thead><tbody id="bases"></tbody></table></div></div>
+</div>
+</section>
+
+<section class="panel" id="panel-days">
+<div class="day-picker" id="dayPicker"></div>
+<article class="card" id="dayCard"></article>
+</section>
+
+<section class="panel" id="panel-costs">
+<div class="grid">
+<div class="card span7"><h2>費用總覽</h2><div style="overflow-x:auto"><table><thead><tr><th>項目</th><th>說明</th><th>金額</th><th>狀態</th></tr></thead><tbody id="costRows"></tbody></table></div></div>
+<div class="card span5"><h2>已知小計</h2><div class="total" id="costTotal"></div><p id="costPer"></p><div id="costNotes"></div></div>
+</div>
+</section>
+
+<section class="panel" id="panel-stay">
+<div class="card"><h2>住宿與交通</h2><p>全程住田浦民宿 6 晚，交通以 Uber／計程車為主，放射狀玩釜山。住宿名稱可點開訂房頁，餐廳與地點名稱可點開地圖。</p><div style="overflow-x:auto"><table><thead><tr><th>日期</th><th>基地</th><th>晚數</th><th>住宿</th></tr></thead><tbody id="bases2"></tbody></table></div><p class="note">交通：全程 Uber／計程車，整趟估算 NT$6,000；機場接送由民宿老闆預約（約 30～40 分鐘）。釜山 PASS Big 3 含 Spa Land、松島纜車、Arte Museum。</p></div>
+</section>
+
+<section class="panel" id="panel-backups"><div class="grid" id="backupCards"></div></section>
+
+<footer class="footer">行程計畫書模板試作版 · 資料來源：Word 行程檔 · 照片為規劃參考並附原始網誌連結 · 最後更新 <span id="updated2"></span></footer>
+</main>
+
+
+<script src="data.js?v=1"></script>
+<script src="../../assets/leaflet.js?v=1"></script>
+<script src="../../assets/trip.js?v=1"></script>
+</body>
+</html>
