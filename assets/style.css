@@ -61,3 +61,5 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px
 @media(max-width:760px){.osm-map{height:330px}}
 .num-pin{background:var(--green);color:#fff;border:3px solid #fffdf7;border-radius:50%;width:30px;height:30px;line-height:24px;text-align:center;font-weight:800;font-size:14px;box-shadow:0 2px 8px rgba(0,0,0,.35)}
 .leaflet-popup-content{font-family:inherit;font-size:14px}
+
+.leaflet-container img{width:auto;height:auto;max-width:none;border-radius:0}
