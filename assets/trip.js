@@ -2,6 +2,7 @@ const T=window.TRIP, $=id=>document.getElementById(id);
 const money=n=>'NT$'+n.toLocaleString('zh-TW');
 $('cover').src=T.cover;$('dates').textContent=T.dates;$('title').textContent=T.title;$('subtitle').textContent=T.subtitle;
 $('daysLabel').textContent=T.daysLabel;$('updated').textContent=T.updated;$('updated2').textContent=T.updated;$('purpose').textContent=T.purpose;
+$('panel-overview').classList.add('active');
 $('route').innerHTML=T.route.map((x,i)=>(i?'<i>→</i>':'')+'<span>'+x+'</span>').join('');
 
 
@@ -24,6 +25,7 @@ if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L)
       .bindTooltip(p.label, {permanent:true, direction:'top', offset:[0,-16]});
   });
   map.fitBounds(L.latLngBounds(latlngs).pad(0.12));
+  setTimeout(()=>{map.invalidateSize();map.fitBounds(L.latLngBounds(latlngs).pad(0.12));},300);
 } else // 路線地圖示意圖備援
 if (T.map && T.map.points && T.map.points.length) {
   const pts = T.map.points;
