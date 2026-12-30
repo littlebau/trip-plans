@@ -81,5 +81,14 @@ window.TRIPS = [
     summary: "亞庇加雅街、丹絨亞路夕陽、邦加灣紅樹林螢火蟲天空之鏡、馬努幹島沙比島浮潛、九魯河泛舟，五人自由行。",
     cover: "trips/sabah-2024/images/route-poster.webp",
     href: "trips/sabah-2024/"
+  }  ,
+  {
+    id: "tokyo-2023",
+    name: "2023 東京",
+    title: "富士山 · 輕井澤 · 東京八天",
+    dates: "2023.11.05 — 11.12",
+    summary: "成田租車自駕，河口湖紅葉與富士山、山中湖海陸巴士、輕井澤雲場池、昭和紀念公園銀杏、淺草晴空塔，三人自由行。",
+    cover: "trips/tokyo-2023/images/route-poster.webp",
+    href: "trips/tokyo-2023/"
   }
 ];
