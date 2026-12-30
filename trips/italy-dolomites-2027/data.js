@@ -8,6 +8,18 @@ window.TRIP = {
   purpose: "出發前給自己與同行人看的行程計畫書：每天去哪、吃什麼、住哪裡、幾點出發，一頁看完。",
   cover: "images/image44.webp",
   route: ["威尼斯機場", "加達湖", "Ortisei", "Moena", "San Vito", "威尼斯"],
+  map: {
+    caption: "示意圖非比例尺：威尼斯機場取車，先西行加達湖，再由西向東穿越多洛米蒂，最後回威尼斯還車。",
+    points: [
+      {x:752,y:292,label:"威尼斯機場",sub:"取車／還車",anchor:"end",dy:-34},
+      {x:118,y:238,label:"加達湖檸檬小鎮",sub:"2 晚",anchor:"start",dy:6},
+      {x:372,y:140,label:"Ortisei",sub:"西多洛米蒂 · 5 晚",anchor:"middle",dy:-40},
+      {x:438,y:226,label:"Moena",sub:"南多洛米蒂 · 3 晚",anchor:"middle",dy:38},
+      {x:628,y:158,label:"San Vito",sub:"東多洛米蒂 · 3 晚",anchor:"middle",dy:-40},
+      {x:692,y:348,label:"威尼斯",sub:"2 晚",anchor:"end",dy:36}
+    ],
+    legs: ["170 km · 約 2.5 小時", "約 2.5 小時", "山口公路", "約 2.5 小時", "約 2 小時", ""]
+  },
   flights: [
     ["去程", "7/3 00:30 桃園 → 杜拜轉機 → 13:30 威尼斯 VCE", "阿聯酋航空 EK387／EK135（參考航班）"],
     ["回程", "7/18 15:35 威尼斯 → 杜拜轉機 → 7/19 16:15 桃園", "阿聯酋航空 EK136／EK366（參考航班）"]
