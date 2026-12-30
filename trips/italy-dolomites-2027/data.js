@@ -26,7 +26,7 @@ window.TRIP = {
     ["回程", "7/18 15:35 威尼斯 → 杜拜轉機 → 7/19 16:15 桃園", "阿聯酋航空 EK136／EK366（參考航班）"]
   ],
   bases: [
-    ["7/3–7/5", "加達湖檸檬小鎮", "2 晚", "Casa L'Andrunèl（名稱待確認）"],
+    ["7/3–7/5", "加達湖檸檬小鎮", "2 晚", "Hotel Castell - Montagnoli Group"],
     ["7/5–7/10", "Ortisei 西多洛米蒂", "5 晚", "Apartments Christa App A"],
     ["7/10–7/13", "Moena 南多洛米蒂", "3 晚", "Casa Patty Moena"],
     ["7/13–7/16", "San Vito di Cadore 東多洛米蒂", "3 晚", "Patty's House – Marcora"],
@@ -34,14 +34,14 @@ window.TRIP = {
   ],
   costs: [
     ["國際機票", "NT$35,000 × 4 人", 140000, "預算"],
-    ["住宿 15 晚", "五個基地合計", 172265, "部分金額待確認"],
+    ["住宿 15 晚", "加達湖 24,488＋Ortisei 65,862＋Moena 31,350＋San Vito 35,565＋威尼斯 15,000", 172265, "已確定，一個月前可免費取消"],
     ["租車", "Peugeot 5008 同級 · 7/3–7/16 共 13 天，合約價 NT$63,000＋代訂費 NT$1,500", 64500, "實際報價 2026/11/13，訂車時付款（期限 15.01.27）"],
     ["纜車票", "NT$6,000 × 4 人", 24000, "預估"]
   ],
   costNotes: ["已知項目小計 NT$400,765、每人約 NT$100,191；油錢、餐食、保險、網卡、城市稅與威尼斯交通尚未計入。", "餐食先抓每人約 NT$20,000，實際依自煮與餐廳比例調整。"],
   links: {
     "Bar Al Porto": "https://maps.app.goo.gl/nqsQi5U67nNc92NRA",
-    "Casa L'Andrunèl": "https://www.booking.com/hotel/it/casa-l-39-andrunel.zh-tw.html",
+    "Hotel Castell - Montagnoli Group": "https://www.booking.com/Share-EPupYO",
     "加達湖第一篇": "https://sherowang.blogspot.com/2024/05/20230605.html?m=1",
     "檸檬香氣中漫步鮮花盛開的迷人小鎮": "https://magiccat.tw/limone-sul-garda/",
     "Turista Pizzeria/Backery/Pastry": "https://share.google/iVQLgLdvhUtZI17Sg",
@@ -181,7 +181,7 @@ window.TRIP = {
   backups: [
     ["體力彈性版", "Seceda、刀鋸山、三峰山、五塔山都已準備縮短路線；累了就折返，不硬走完。"],
     ["山景審美疲勞備案", "第 7 天可換修道院酒莊＋城堡；第 9 天可換 Bolzano 冰人博物館與市集。"],
-    ["待確認", "檸檬小鎮住宿名稱（Casa L'Andrunèl／Hotel Castell 兩個版本）；威尼斯住宿金額（NT$15,000／NT$11,911）；東多洛米蒂訂房紀錄；機票尚未訂。"],
+    ["待確認", "機票尚未訂（預算每人 NT$35,000，只看阿聯酋）；租車訂車時付款期限 15.01.27。住宿五間已確定，一個月前可免費取消。"],
     ["照片來源", "本頁照片為行程規劃參考，擷取自各日所附網誌連結；正式公開分享前建議換成自有照片或保留來源標示。"]
   ]
 };
