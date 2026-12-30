@@ -121,4 +121,14 @@ window.TRIPS = [
     cover: "trips/penghu-2021/images/route-poster.webp",
     href: "trips/penghu-2021/"
   }
+  ,
+  {
+    id: "nantou-2021",
+    name: "2021 南投清境宜蘭",
+    title: "南投 · 清境 · 宜蘭八天",
+    dates: "2021.11.07 — 11.14",
+    summary: "日月潭單車環湖、埔里廣興紙寮、清境餵羊合歡山觀星、石門山百岳、福壽山楓葉武陵農場、宜蘭三星蔥派，家庭自駕。",
+    cover: "trips/nantou-2021/images/route-poster.webp",
+    href: "trips/nantou-2021/"
+  }
 ];
