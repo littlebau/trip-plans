@@ -63,5 +63,14 @@ window.TRIPS = [
     summary: "名古屋城大須熱田神宮、名花之里、伊勢神宮、吉卜力公園、香嵐溪賞楓、高山白川鄉合掌村，三人自由行。",
     cover: "trips/nagoya-2024/images/route-poster.webp",
     href: "trips/nagoya-2024/"
+  },
+  {
+    id: "thailand-2024",
+    name: "2024 泰國",
+    title: "泰國甲米＋芭達雅八天",
+    dates: "2024.07.21 — 07.29",
+    summary: "甲米澳南、大象保護區、萊利攀岩、洪島、皮皮島，再轉芭達雅水世界與真理寺，兩人自由行。",
+    cover: "trips/thailand-2024/images/route-poster.webp",
+    href: "trips/thailand-2024/"
   }
 ];
