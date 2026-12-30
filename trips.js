@@ -36,5 +36,14 @@ window.TRIPS = [
     summary: "水明漾夕陽、烏魯瓦圖火舞、烏布梯田猴林與狗狗瑜珈、瀑布巡禮、努沙杜瓦萬麗耍廢，三人自由行。",
     cover: "trips/bali-2026/images/image12.webp",
     href: "trips/bali-2026/"
+  }  ,
+  {
+    id: "okinawa-2026",
+    name: "2026 沖繩",
+    title: "日本沖繩寒假 8 天 7 夜自駕",
+    dates: "2026.01.31 — 02.07",
+    summary: "中部包棟民宿基地、美國村、玉泉洞、美麗海水族館、八重岳賞櫻、萬座毛古宇利島、波上宮，14 人團自駕。",
+    cover: "trips/okinawa-2026/images/image1.webp",
+    href: "trips/okinawa-2026/"
   }
 ];
