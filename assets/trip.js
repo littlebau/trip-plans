@@ -39,7 +39,6 @@ if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L)
       .bindTooltip(p.label, {permanent:true, direction:p.tip||'top', offset:p.tip==='bottom'?[0,16]:p.tip==='right'?[16,0]:[0,-16]});
   });
   map.fitBounds(L.latLngBounds(latlngs).pad(0.12));
-  setTimeout(()=>{map.invalidateSize();map.fitBounds(L.latLngBounds(latlngs).pad(0.12));},300);
 } else // 路線地圖示意圖備援
 if (T.map && T.map.points && T.map.points.length) {
   const pts = T.map.points;
