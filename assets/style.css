@@ -66,3 +66,14 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px
 .leaflet-container img{width:auto;height:auto;max-width:none;border-radius:0}
 
 .leaflet-tile{filter:saturate(.82) sepia(.14) brightness(1.02)}
+
+.poster-map{position:relative}
+.poster-map>img{display:block;width:100%;height:auto}
+.poster-map>svg{position:absolute;inset:0;width:100%;height:calc(100% - 38px)}
+.poster-pin{position:absolute;transform:translate(-50%,-50%);display:flex;align-items:center;gap:6px;z-index:2}
+.poster-num{background:#b4552d;color:#fff;border:2.5px solid #fffdf7;border-radius:50%;width:27px;height:27px;line-height:22px;text-align:center;font-weight:800;font-size:13px;box-shadow:0 2px 8px rgba(60,40,20,.45);flex:none}
+.poster-label{background:rgba(255,253,247,.92);border:1px solid rgba(138,109,75,.45);border-radius:10px;padding:3px 9px;font-weight:800;font-size:13.5px;color:#263238;white-space:nowrap;box-shadow:0 2px 8px rgba(60,40,20,.25)}
+.poster-label small{display:block;font-weight:600;font-size:11px;color:#6b7168}
+@media(max-width:760px){.poster-label{font-size:11px;padding:2px 6px}.poster-label small{font-size:9.5px}.poster-num{width:22px;height:22px;line-height:17px;font-size:11px}}
+
+.poster-pin.flip{flex-direction:row-reverse}
