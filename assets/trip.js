@@ -4,7 +4,27 @@ $('cover').src=T.cover;$('dates').textContent=T.dates;$('title').textContent=T.t
 $('daysLabel').textContent=T.daysLabel;$('updated').textContent=T.updated;$('updated2').textContent=T.updated;$('purpose').textContent=T.purpose;
 $('route').innerHTML=T.route.map((x,i)=>(i?'<i>→</i>':'')+'<span>'+x+'</span>').join('');
 
-// 路線地圖示意圖（模板功能：資料檔提供 map.points 座標即可）
+
+// OpenStreetMap 真地圖（模板功能：map.points 有 lat/lng 時優先使用）
+if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L) {
+  const pts = T.map.points;
+  $('route').insertAdjacentHTML('afterend',
+    '<div class="route-map"><div id="osmMap" class="osm-map"></div><div class="cap">'+(T.map.caption||'')+'</div></div>');
+  const map = L.map('osmMap', {scrollWheelZoom:false});
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 18,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+  }).addTo(map);
+  const latlngs = pts.map(p=>[p.lat,p.lng]);
+  L.polyline(latlngs, {color:'#c48b7a', weight:4, dashArray:'10 8'}).addTo(map);
+  pts.forEach((p,i)=>{
+    L.marker([p.lat,p.lng], {icon: L.divIcon({className:'', html:'<div class="num-pin">'+(i+1)+'</div>', iconSize:[30,30], iconAnchor:[15,15]})})
+      .addTo(map)
+      .bindPopup('<b>'+(i+1)+'. '+p.label+'</b><br>'+p.sub)
+      .bindTooltip(p.label, {permanent:true, direction:'top', offset:[0,-16]});
+  });
+  map.fitBounds(L.latLngBounds(latlngs).pad(0.12));
+} else // 路線地圖示意圖備援
 if (T.map && T.map.points && T.map.points.length) {
   const pts = T.map.points;
   const path = pts.map((p,i)=>(i?'L':'M')+p.x+' '+p.y).join(' ');
