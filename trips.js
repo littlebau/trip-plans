@@ -111,4 +111,14 @@ window.TRIPS = [
     cover: "trips/kinmen-2022/images/route-poster.webp",
     href: "trips/kinmen-2022/"
   }
+  ,
+  {
+    id: "penghu-2021",
+    name: "2021 澎湖",
+    title: "澎湖春假 6 天 · 花火節與南海跳島",
+    dates: "2021.04.26 — 05.01",
+    summary: "西嶼跨海大橋二崁、花火節開幕夜、南海之星跳島七美、馬公中央老街海上花火船、湖西摩西分海，多家庭同行。",
+    cover: "trips/penghu-2021/images/route-poster.webp",
+    href: "trips/penghu-2021/"
+  }
 ];
