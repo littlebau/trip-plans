@@ -11,10 +11,8 @@
 <header class="portal-head">
   <div class="kicker" style="color:var(--brown)">TRIP PLANS</div>
   <h1>旅遊計畫入口</h1>
-  <p class="portal-sub">每一趟計畫中的旅行一張卡，點進去就是那趟的完整計畫書：逐日行程、照片、費用與備案。按下方按鈕可依狀態切換。</p>
+  <p class="portal-sub">每一趟旅行一張卡，點進去就是那趟的完整計畫書：逐日行程、照片、費用與備案。</p>
 </header>
-
-<nav class="tabs"><div class="tabs-inner" id="filters"></div></nav>
 
 <main class="wrap">
   <div class="trip-grid" id="tripGrid"></div>
@@ -23,25 +21,19 @@
 
 <script src="trips.js"></script>
 <script>
-const filters = ["全部", "規劃中", "已完成"];
 const grid = document.getElementById("tripGrid");
-function render(filter) {
-  document.querySelectorAll("#filters .tab").forEach(b =>
-    b.classList.toggle("active", b.textContent === filter));
-  const list = window.TRIPS.filter(t => filter === "全部" || t.status === filter);
+function render() {
+  const list = window.TRIPS;
   grid.innerHTML = list.length ? list.map(t =>
     '<a class="trip-card" href="' + t.href + '">' +
       '<img src="' + t.cover + '" alt="' + t.name + ' 封面">' +
-      '<div class="in"><span class="status">' + t.status + ' · ' + t.dates + '</span>' +
+      '<div class="in"><span class="status">' + t.dates + '</span>' +
       '<h2>' + t.name + '</h2><div>' + t.title + '</div>' +
       '<p class="note">' + t.summary + '</p>' +
       '<span class="go">打開這趟計畫 →</span></div></a>'
-  ).join("") : '<div class="empty">這個狀態還沒有行程。下一趟計畫開始時，跟阿比說一聲就會加進來。</div>';
+  ).join("") : '<div class="empty">還沒有行程。下一趟計畫開始時，跟阿比說一聲就會加進來。</div>';
 }
-document.getElementById("filters").innerHTML =
-  filters.map(f => '<button class="tab">' + f + '</button>').join("");
-document.querySelectorAll("#filters .tab").forEach(b => b.onclick = () => render(b.textContent));
-render("全部");
+render();
 </script>
 </body>
 </html>
