@@ -21,15 +21,11 @@ $('route').innerHTML=T.route.map((x,i)=>(i?'<i>→</i>':'')+'<span>'+x+'</span>'
 
 
 
-// 海報風路線圖（模板功能：map.poster + points 的 px/py 百分比座標）
+// 海報風路線圖（模板功能：map.poster 為已排版好的海報圖）
 if (T.map && T.map.poster) {
-  const pts=T.map.points;
-  const path=pts.map((p,i)=>(i?'L':'M')+p.px+' '+p.py).join(' ');
-  const pins=pts.map((p,i)=>'<div class="poster-pin'+(p.px>80?' flip':'')+'" style="left:'+p.px+'%;top:'+p.py+'%"><span class="poster-num">'+(i+1)+'</span><span class="poster-label">'+p.label+'<small>'+p.sub+'</small></span></div>').join('');
   $('route').insertAdjacentHTML('afterend',
     '<div class="route-map poster-map"><img src="'+T.map.poster+'" alt="路線海報示意圖">'
-    +'<svg viewBox="0 0 100 75" preserveAspectRatio="none"><path d="'+path.replace(/([ML])(\d+) (\d+)/g,(m,c,x,y)=>c+x+' '+(y*0.75))+'" fill="none" stroke="#fffdf7" stroke-width="1.1" stroke-dasharray="2.2 1.6" stroke-linecap="round" opacity=".9"/><path d="'+path.replace(/([ML])(\d+) (\d+)/g,(m,c,x,y)=>c+x+' '+(y*0.75))+'" fill="none" stroke="#b4552d" stroke-width=".55" stroke-dasharray="2.2 1.6" stroke-linecap="round"/></svg>'
-    +pins+'<div class="cap">'+(T.map.caption||'')+'</div></div>');
+    +'<div class="cap">'+(T.map.caption||'')+'</div></div>');
 } else // OpenStreetMap 真地圖（模板功能：map.points 有 lat/lng 時優先使用）
 if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L) {
   const pts = T.map.points;
