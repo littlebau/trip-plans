@@ -54,7 +54,8 @@ table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px
 .empty{border:1.5px dashed var(--line);border-radius:20px;padding:28px;color:var(--muted);background:rgba(255,253,247,.55)}
 @media(max-width:760px){.portal-head{padding:28px 14px 4px}.trip-grid{grid-template-columns:1fr}}
 .route-map{margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:linear-gradient(180deg,#eef4ea,#f8f3e4)}
-.route-map svg{display:block;width:100%;height:auto}
+.route-map>svg{display:block;width:100%;height:auto}
+.leaflet-control-attribution svg{width:12px;height:8px}
 .route-map .cap{padding:9px 13px;font-size:13px;color:var(--muted);border-top:1px solid var(--line);background:rgba(255,253,247,.75)}
 
 .osm-map{height:400px;width:100%;z-index:1}
