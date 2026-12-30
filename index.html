@@ -23,7 +23,7 @@
 <script>
 const grid = document.getElementById("tripGrid");
 function render() {
-  const list = window.TRIPS;
+  const list = [...window.TRIPS].sort((a,b)=>String(b.dates).localeCompare(String(a.dates))); // 依出發日期新到舊
   grid.innerHTML = list.length ? list.map(t =>
     '<a class="trip-card" href="' + t.href + '">' +
       '<img src="' + t.cover + '" alt="' + t.name + ' 封面">' +
