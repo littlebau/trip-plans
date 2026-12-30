@@ -20,7 +20,7 @@ function renderDay(i){
  $('dayCard').innerHTML=
  '<div class="day-head"><div><div class="note">Day '+d.n+' · '+d.date+' · 住 '+d.base+'</div><h2>'+d.title+'</h2></div><span class="badge">體力：'+d.effort+'</span></div>'+
  '<p>'+d.summary+'</p>'+
- (d.photos.length?'<div class="photos">'+d.photos.map(p=>'<img loading="lazy" src="trips/italy-dolomites-2027/images/'+p+'.webp" alt="'+d.title+' 參考照片">').join('')+'</div><div class="note">照片來源見下方參考網誌連結。</div>':'')+
+ (d.photos.length?'<div class="photos">'+d.photos.map(p=>'<img loading="lazy" src="images/'+p+'.webp" alt="'+d.title+' 參考照片">').join('')+'</div><div class="note">照片來源見下方參考網誌連結。</div>':'')+
  '<div class="facts"><div class="fact"><b>餐食</b>'+d.meals+'</div><div class="fact"><b>住宿</b>'+d.stay+'</div></div>'+
  '<h3>當天時間安排</h3><ul class="timeline">'+d.timeline.map(t=>'<li><time>'+t[0]+'</time><span>'+t[1]+'</span></li>').join('')+'</ul>'+
  (d.backup?'<div class="backup"><b>彈性備案：</b>'+d.backup+'</div>':'')+
