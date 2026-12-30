@@ -72,5 +72,14 @@ window.TRIPS = [
     summary: "甲米澳南、大象保護區、萊利攀岩、洪島、皮皮島，再轉芭達雅水世界與真理寺，兩人自由行。",
     cover: "trips/thailand-2024/images/route-poster.webp",
     href: "trips/thailand-2024/"
+  },
+  {
+    id: "sabah-2024",
+    name: "2024 沙巴",
+    title: "馬來西亞沙巴五天",
+    dates: "2024.04.24 — 04.28",
+    summary: "亞庇加雅街、丹絨亞路夕陽、邦加灣紅樹林螢火蟲天空之鏡、馬努幹島沙比島浮潛、九魯河泛舟，五人自由行。",
+    cover: "trips/sabah-2024/images/route-poster.webp",
+    href: "trips/sabah-2024/"
   }
 ];
