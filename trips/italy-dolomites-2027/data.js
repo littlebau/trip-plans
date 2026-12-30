@@ -12,11 +12,11 @@ window.TRIP = {
     caption: "OpenStreetMap 真地圖，可拖動與縮放；虛線為移動順序（非實際道路）。威尼斯機場取車，先西行加達湖，再由西向東穿越多洛米蒂，最後回威尼斯還車。",
     points: [
       {x:752,y:292,lat:45.5053,lng:12.3519,label:"威尼斯機場",sub:"取車／還車",anchor:"end",dy:-34},
-      {x:118,y:238,lat:45.8150,lng:10.7910,label:"加達湖檸檬小鎮",sub:"2 晚",anchor:"start",dy:6},
+      {x:118,y:238,lat:45.8150,lng:10.7910,label:"加達湖檸檬小鎮",tip:"right",sub:"2 晚",anchor:"start",dy:6},
       {x:372,y:140,lat:46.5760,lng:11.6710,label:"Ortisei",sub:"西多洛米蒂 · 5 晚",anchor:"middle",dy:-40},
-      {x:438,y:226,lat:46.3770,lng:11.6590,label:"Moena",sub:"南多洛米蒂 · 3 晚",anchor:"middle",dy:38},
+      {x:438,y:226,lat:46.3770,lng:11.6590,label:"Moena",tip:"bottom",sub:"南多洛米蒂 · 3 晚",anchor:"middle",dy:38},
       {x:628,y:158,lat:46.4640,lng:12.2080,label:"San Vito",sub:"東多洛米蒂 · 3 晚",anchor:"middle",dy:-40},
-      {x:692,y:348,lat:45.4900,lng:12.2380,label:"威尼斯",sub:"2 晚",anchor:"end",dy:36}
+      {x:692,y:348,lat:45.4900,lng:12.2380,label:"威尼斯",tip:"bottom",sub:"2 晚",anchor:"end",dy:36}
     ],
     legs: ["170 km · 約 2.5 小時", "約 2.5 小時", "山口公路", "約 2.5 小時", "約 2 小時", ""]
   },
