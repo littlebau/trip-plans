@@ -106,6 +106,6 @@ renderDay(0);
 $('costRows').innerHTML=T.costs.map(c=>'<tr><td><b>'+c[0]+'</b></td><td>'+c[1]+'</td><td>'+money(c[2])+'</td><td>'+c[3]+'</td></tr>').join('');
 const total=T.costs.reduce((s,c)=>s+c[2],0);
 $('costTotal').textContent=money(total);
-$('costPer').innerHTML='四人已知項目小計，每人約 <b>'+money(Math.round(total/4))+'</b>。';
+const people=T.people||4;$('costPer').innerHTML=people+' 人已知項目小計，每人約 <b>'+money(Math.round(total/people))+'</b>。';
 $('costNotes').innerHTML=T.costNotes.map(n=>'<p class="note">'+n+'</p>').join('');
 $('backupCards').innerHTML=T.backups.map(b=>'<div class="card span4"><h3>'+b[0]+'</h3><p>'+b[1]+'</p></div>').join('');
