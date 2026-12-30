@@ -27,5 +27,14 @@ window.TRIPS = [
     summary: "海雲台膠囊列車、慶州賞楓、影島白淺灘、甘川洞、廣安里夜景、梵魚寺，四人自由行。",
     cover: "trips/busan-2026/images/image9.webp",
     href: "trips/busan-2026/"
+  },
+  {
+    id: "bali-2026",
+    name: "2026 峇里島",
+    title: "峇里島九日療癒之旅",
+    dates: "2026.04.25 — 05.03",
+    summary: "水明漾夕陽、烏魯瓦圖火舞、烏布梯田猴林與狗狗瑜珈、瀑布巡禮、努沙杜瓦萬麗耍廢，三人自由行。",
+    cover: "trips/bali-2026/images/image12.webp",
+    href: "trips/bali-2026/"
   }
 ];
