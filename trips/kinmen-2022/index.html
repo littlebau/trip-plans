@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>2022 金門｜旅遊計畫</title>
+<link rel="stylesheet" href="../../assets/leaflet.css?v=1">
+<link rel="stylesheet" href="../../assets/style.css?v=1">
+</head>
+<body>
+<a class="back" href="../../">← 回旅遊計畫入口</a>
+
+<header class="hero"><div class="hero-card">
+<img id="cover" alt="金門路線海報">
+<div class="hero-text">
+<div class="kicker" id="dates"></div>
+<h1 id="title"></h1>
+<div class="subtitle" id="subtitle"></div>
+<div class="meta"><span id="daysLabel"></span><span id="updated"></span><span>按下方按鈕切換分頁</span></div>
+</div></div></header>
+
+<nav class="tabs"><div class="tabs-inner" id="tabs"></div></nav>
+
+<main class="wrap">
+<section class="panel" id="panel-overview">
+<div class="grid">
+<div class="card span7"><h2>這趟怎麼走</h2><p id="purpose"></p><div class="route" id="route"></div></div>
+<div class="card span5"><h2>交通資訊</h2><div id="flights"></div></div>
+<div class="card span12"><h2>住宿基地</h2><div style="overflow-x:auto"><table><thead><tr><th>日期</th><th>基地</th><th>晚數</th><th>住宿</th></tr></thead><tbody id="bases"></tbody></table></div></div>
+</div>
+</section>
+
+<section class="panel" id="panel-days">
+<div class="day-picker" id="dayPicker"></div>
+<article class="card" id="dayCard"></article>
+</section>
+
+<section class="panel" id="panel-costs">
+<div class="grid">
+<div class="card span7"><h2>費用總覽</h2><div style="overflow-x:auto"><table><thead><tr><th>項目</th><th>說明</th><th>金額</th><th>狀態</th></tr></thead><tbody id="costRows"></tbody></table></div></div>
+<div class="card span5"><h2>已知小計</h2><div class="total" id="costTotal"></div><p id="costPer"></p><div id="costNotes"></div></div>
+</div>
+</section>
+
+<section class="panel" id="panel-stay">
+<div class="card"><h2>住宿與交通</h2><p>寓拾參 3 晚（整層包棟、兩間雙人房）、古寧歇心院 1 晚（含早餐）、閒事別館 3 晚（含早餐），共 7 晚。住宿與餐廳名稱可點開訂房或介紹頁。</p><div style="overflow-x:auto"><table><thead><tr><th>日期</th><th>基地</th><th>晚數</th><th>住宿</th></tr></thead><tbody id="bases2"></tbody></table></div><p class="note">交通：台中—金門國內線來回，金門機場金豐租機車兩台到週日（已預約，需重型機車駕照），行李可由民宿／租車業者往返寄送搬運；島上以機車為主要交通工具，另有台灣好行導覽公車與古寧頭電瓶車。秋天是金門最好的旅遊季節（原文）。</p></div>
+</section>
+
+<section class="panel" id="panel-backups"><div class="grid" id="backupCards"></div></section>
+
+<footer class="footer">行程計畫書模板試作版 · 資料來源：Word 行程檔 · 照片為規劃參考並附原始網誌連結 · 最後更新 <span id="updated2"></span></footer>
+</main>
+
+
+<script src="data.js?v=1"></script>
+<script src="../../assets/leaflet.js?v=1"></script>
+<script src="../../assets/trip.js?v=1"></script>
+</body>
+</html>
