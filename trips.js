@@ -101,4 +101,14 @@ window.TRIPS = [
     cover: "trips/alishan-kenting-2023/images/route-poster.webp",
     href: "trips/alishan-kenting-2023/"
   }
+  ,
+  {
+    id: "kinmen-2022",
+    name: "2022 金門",
+    title: "金門八天 · 機車慢遊戰地與聚落",
+    dates: "2022.11.06 — 11.13",
+    summary: "台中飛金門租機車，金城後浦夜遊、烈嶼九宮坑道、古寧頭電瓶車、金湖料羅灣、金沙陽翟山后、沙美瓊林導覽。",
+    cover: "trips/kinmen-2022/images/route-poster.webp",
+    href: "trips/kinmen-2022/"
+  }
 ];
