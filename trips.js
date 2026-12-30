@@ -18,5 +18,14 @@ window.TRIPS = [
     summary: "皇后鎮、格林諾奇、箭鎮金秋、庫克山、蒂卡波星空、奧馬魯藍企鵝、哈比人村，四人自駕。",
     cover: "trips/new-zealand-2025/images/image33.webp",
     href: "trips/new-zealand-2025/"
+  },
+  {
+    id: "busan-2026",
+    name: "2026 釜山",
+    title: "韓國釜山 7 天自由行",
+    dates: "2026.10.31 — 11.06",
+    summary: "海雲台膠囊列車、慶州賞楓、影島白淺灘、甘川洞、廣安里夜景、梵魚寺，四人自由行。",
+    cover: "trips/busan-2026/images/image9.webp",
+    href: "trips/busan-2026/"
   }
 ];
