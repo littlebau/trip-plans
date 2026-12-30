@@ -9,7 +9,7 @@ window.TRIP = {
   cover: "images/image44.webp",
   route: ["威尼斯機場", "加達湖", "Ortisei", "Moena", "San Vito", "威尼斯"],
   map: {
-    poster: "images/route-poster.webp",
+    poster: "images/route-poster.webp?v=3",
     caption: "海報示意圖：位置依真實相對方位繪製。威尼斯機場取車，先西行加達湖，再由西向東穿越多洛米蒂，最後回威尼斯還車。",
     points: [
       {x:752,y:292,lat:45.5053,lng:12.3519,label:"威尼斯機場",px:84,py:66,tip:"left",dx:-14,dy2:-12,sub:"取車／還車",anchor:"end",dy:-34},
