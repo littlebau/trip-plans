@@ -45,5 +45,14 @@ window.TRIPS = [
     summary: "中部包棟民宿基地、美國村、玉泉洞、美麗海水族館、八重岳賞櫻、萬座毛古宇利島、波上宮，14 人團自駕。",
     cover: "trips/okinawa-2026/images/image1.webp",
     href: "trips/okinawa-2026/"
+  }  ,
+  {
+    id: "tohoku-2025",
+    name: "2025 日本東北",
+    title: "日本東北賞楓 9 天自駕",
+    dates: "2025.11.01 — 11.09",
+    summary: "花卷進仙台出，福島會津五色沼、山形山寺鳴子峽、藏王秋保、猊鼻溪平泉、松島夜楓，三人自駕。",
+    cover: "trips/tohoku-2025/images/image6.webp",
+    href: "trips/tohoku-2025/"
   }
 ];
