@@ -12,9 +12,10 @@ if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L)
   $('route').insertAdjacentHTML('afterend',
     '<div class="route-map"><div id="osmMap" class="osm-map"></div><div class="cap">'+(T.map.caption||'')+'</div></div>');
   const map = L.map('osmMap', {scrollWheelZoom:false});
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+    subdomains:'abcd',
     maxZoom: 18,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/attributions" target="_blank" rel="noopener">CARTO</a>'
   }).addTo(map);
   const latlngs = pts.map(p=>[p.lat,p.lng]);
   L.polyline(latlngs, {color:'#c48b7a', weight:4, dashArray:'10 8'}).addTo(map);
@@ -22,7 +23,7 @@ if (T.map && T.map.points && T.map.points[0] && T.map.points[0].lat && window.L)
     L.marker([p.lat,p.lng], {icon: L.divIcon({className:'', html:'<div class="num-pin">'+(i+1)+'</div>', iconSize:[30,30], iconAnchor:[15,15]})})
       .addTo(map)
       .bindPopup('<b>'+(i+1)+'. '+p.label+'</b><br>'+p.sub)
-      .bindTooltip(p.label, {permanent:true, direction:'top', offset:[0,-16]});
+      .bindTooltip(p.label, {permanent:true, direction:p.tip||'top', offset:p.tip==='bottom'?[0,16]:p.tip==='right'?[16,0]:[0,-16]});
   });
   map.fitBounds(L.latLngBounds(latlngs).pad(0.12));
   setTimeout(()=>{map.invalidateSize();map.fitBounds(L.latLngBounds(latlngs).pad(0.12));},300);
