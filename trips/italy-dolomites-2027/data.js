@@ -6,7 +6,7 @@ window.TRIP = {
   daysLabel: "17 天 · 四人自駕",
   updated: "2026-12-30 試作版",
   purpose: "出發前給自己與同行人看的行程計畫書：每天去哪、吃什麼、住哪裡、幾點出發，一頁看完。",
-  cover: "trips/italy-dolomites-2027/images/image44.webp",
+  cover: "images/image44.webp",
   route: ["威尼斯機場", "加達湖", "Ortisei", "Moena", "San Vito", "威尼斯"],
   flights: [
     ["去程", "7/3 00:30 桃園 → 杜拜轉機 → 13:30 威尼斯 VCE", "阿聯酋航空 EK387／EK135（參考航班）"],
